@@ -14,6 +14,18 @@ Negative skewness is a probability of getting an outcome below the mean of a dis
 
 A kurtosis of higher than 3 is no longer considered a gaussian (normal) distribution.
 
+We can cook up a statistical test that tells us if a distribution is normal or not.
+
+Fixed income arbitrage.
+
+
+The lowest recorded monthy return for the global macro hedge fund index from 1997-2018 is -3.1%
+Such an event would occur with a 0.63% probability if the return distribution was normal. 
+How many months on average would one have to wait to observe such an event?
+
+The answer is 1/0.63 = 158.73 months
+
+
 
 
 
