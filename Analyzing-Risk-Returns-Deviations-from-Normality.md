@@ -25,6 +25,10 @@ How many months on average would one have to wait to observe such an event?
 
 The answer is 1/0.63 = 158.73 months
 
+Jacque-Bera statistics.
+
+Don't assume asset returns are normally distributed.
+Deviations from normality can be pretty severe.
 
 
 
